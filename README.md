@@ -3,6 +3,8 @@
 A personal music archiving dashboard — check your listening taste, find new music, and keep what you love.
 Built from the **UI / Overview** Figma frame (2026 AI Study).
 
+**Live:** https://kyoonjid.github.io/muu/
+
 ![Analyze · Discover · Archive](https://img.shields.io/badge/sections-Analyze%20·%20Discover%20·%20Archive-151515)
 
 ## Stack
