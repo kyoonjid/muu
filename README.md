@@ -21,19 +21,23 @@ npm run build    # dist/ 에 배포용 빌드 생성
 ## 폴더 구조
 
 ```
-src/
-├── App.jsx                # 페이지 레이아웃 + 상태 (메뉴, 좋아요, 재생 중인 곡)
-├── data.js                # 화면 기획서 기준 가상 데이터
-├── styles/
-│   ├── tokens.css         # 색상 · 간격 · 모서리 토큰, 강조 그라데이션
-│   └── base.css
-└── components/
-    ├── Sidebar.jsx        # 로고, 메뉴, 프로필
-    ├── TopBar.jsx         # 인사말, 검색
-    ├── Card.jsx           # 섹션 + 카드 (벤토 그리드)
-    ├── charts.jsx         # My Taste 막대, Weekly 알약 막대, Time Pattern 도넛
-    ├── music.jsx          # 앨범 행, 곡 카드, 좋아요 버튼, 플레이리스트 카드, 재생바
-    └── icons.jsx
+├── index.html             # 진입 HTML (Wanted Sans 폰트 로드)
+├── public/favicon.svg     # muu 로고 마크
+└── src/
+    ├── main.jsx           # React 진입점
+    ├── App.jsx            # 페이지 레이아웃 + 상태 (메뉴, 좋아요, 재생 중인 곡)
+    ├── App.css            # 그리드 + 반응형 브레이크포인트
+    ├── data.js            # 화면 기획서 기준 가상 데이터
+    ├── styles/
+    │   ├── tokens.css     # 색상 · 간격 · 모서리 토큰, 강조 그라데이션
+    │   └── base.css       # 초기화 + 기본 타이포
+    └── components/        # icons.jsx 외에는 같은 이름의 .css 파일이 함께 있어요
+        ├── Sidebar.jsx    # 로고, 메뉴, 프로필
+        ├── TopBar.jsx     # 인사말, 검색
+        ├── Card.jsx       # 섹션 + 카드 (벤토 그리드)
+        ├── charts.jsx     # My Taste 막대, Weekly 알약 막대, Time Pattern 도넛
+        ├── music.jsx      # 앨범 행, 곡 카드, 좋아요 버튼, 플레이리스트 카드, 재생바
+        └── icons.jsx      # 하트, 검색, 재생 등 SVG 아이콘
 ```
 
 | Figma 컴포넌트 | 코드 |
@@ -44,6 +48,15 @@ src/
 | Album Row (Featured) | `AlbumRow` |
 | Song Card · Like Button | `SongCard` · `LikeButton` |
 | Playlist Card · Cover Art | `PlaylistCard` (`.cover-art--1..3`) |
+
+## 반응형
+
+| 화면 너비 | 레이아웃 |
+| --- | --- |
+| 1201px 이상 | 사이드바 고정, Analyze 3열, Discover 1:2 |
+| 961–1200px | Analyze 2열, Discover 1열 |
+| 641–960px | 상단 가로 메뉴바, Analyze 1열 |
+| 640px 이하 | 곡 · 플레이리스트 카드 1열 |
 
 ## 인터랙션
 
